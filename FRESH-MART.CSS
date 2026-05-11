@@ -1,0 +1,226 @@
+header{
+    display: flex;
+    gap: 70%;
+    text-align: center;
+    background-color: rgb(0, 102, 255);
+    padding: 50px;
+    color: white;
+}
+header h1{
+    font-size: 36px;
+    font-weight: bold;
+}
+header p{
+    font-size: 28px;
+    font-weight: normal;
+}
+.Available-items{
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  padding: 10px;
+    background-color: rgb(189, 216, 248);
+    border-radius: 12px;
+}
+.Available-Table{
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid rgba(0, 0, 0, 0);
+    border-color: rgba(0, 0, 0, 0.684);
+}
+.Available-Table th, .Available-Table td{
+    border: 1px solid rgba(0, 0, 0, 0);
+    padding: 8px;
+    text-align: left;
+}
+.Available-Table tbody tr {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+.Available-Table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+}   
+.ItemsAdd{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    border: 1px solid black;
+    padding: 10px;
+    flex: 1;
+    background-color: rgb(245, 240, 236);
+}
+#Item-Name {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    cursor: pointer;
+}
+#Item-Name:focus {
+    outline: none;
+    border-color: rgb(0, 102, 255);
+    box-shadow: 0 0 4px rgba(0, 102, 255, 0.3);
+}
+.Add-Item{
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0);
+    padding: 10px;
+    width: 100%;
+    background-color: rgb(0, 183, 0);
+    border-radius: 8px;
+    color: white;
+}
+.Calculate-Change{
+    background-color: royalblue;
+    color: white;
+    padding: 10px 90px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.Clear-All{
+    background-color: red;
+    color: white;
+    padding: 10px 140px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.Total-Amount {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 10px;
+}
+.Amount-Paid-Label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: bold;
+}
+.Amount-Paid-Label input {
+    width: 100%;
+    max-width: 300px;
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 6px;
+}
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+.change-display {
+    font-weight: bold;
+    color: red;
+    font-size: 16px;
+}
+.Bill{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    flex: 1;
+    background-color: rgb(245, 240, 236);
+}
+.Bill h2{
+    color: dodgerblue;
+}
+.outerdiv{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0);
+}
+.Bill-Table{
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 12px;
+}
+.Bill-Table thead tr {
+    background-color: rgb(12, 73, 255);
+}
+.Bill-Table tbody tr {
+    background-color: rgba(12, 73, 255, 0);
+}
+.Bill-Table th,
+.Bill-Table td{
+    border: none;
+    padding: 12px 14px;
+    text-align: left;
+    color: white;
+}.Bill-Table td{
+    background-color: rgba(255, 255, 255, 0.7);
+    border: none;
+    padding: 12px 14px;
+    text-align: left;
+    color: rgb(0, 0, 0);
+}
+.Bill-Table th{
+    font-weight: bold;
+    background-color: rgb(12, 73, 255);
+}
+*{
+    font-family: Arial;
+    margin: 0%;
+    font-size: 33px;
+}
+li{
+    list-style-type: none;
+    gap: 10px;
+}
+.Total-Amounts{
+    color: blue;
+}
+.Change{
+    color: red;
+}
+.results-display {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid rgba(12, 73, 255, 0.3);
+    border-radius: 8px;
+}
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+.placeholder-row {
+    text-align: center;
+    padding: 10px 10px !important;
+    font-size: 24px;
+    color: #999;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.5) !important;
+    letter-spacing: 2px;
+}
+.Remove-Item {
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+.Remove-Item:hover {
+    background-color: #cc0000;
+}
+.Total-Amounts{
+    font-weight: bold;
+    font-size: 30px;
+}
